@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+    <meta charset="UTF-8">
+    <title>Zadanie 4</title>
+</head>
+<body>
+
+<script>
+
+var Tablica = new Array();
+var liczba = 10;
+
+for (var i = 0; i < 10; i++)
+{
+    Tablica[i] = new Array();
+
+    for (var j = 0; j < 10; j++)
+    {
+        Tablica[i][j] = liczba;
+        liczba++;
+    }
+}
+
+
+for (var i = 0; i < 10; i++)
+{
+    for (var j = 0; j < 10; j++)
+    {
+        document.write(Tablica[i][j] + " ");
+    }
+
+    document.write("<br>");
+}
+
+</script>
+
+</body>
+</html>
